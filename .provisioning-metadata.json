@@ -1,0 +1,12 @@
+{
+    "schemaVersion": 1,
+    "generatedAt": "2026-10-15T10:43:53+02:00",
+    "generatedBy": "Referenzvalidator-Validation_Modules-Create_New_Module",
+    "provisioningBuild": "https://jenkins.prod.ccs.gematik.solutions/job/Referenzvalidator-Validation_Modules-Create_New_Module/11/",
+    "templateProject": "referenzvalidator/validation-modules/templates/valmodule-template",
+    "templateProjectId": "2299",
+    "destinationProjectId": "2437",
+    "destinationProject": "referenzvalidator/validation-modules/valmodule-epa-mhd",
+    "ciJob": "Referenzvalidator-valmodule_epa_mhd-CI",
+    "releaseJob": "Referenzvalidator-valmodule_epa_mhd-Release"
+}
