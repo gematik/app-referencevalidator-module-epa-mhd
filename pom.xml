@@ -18,15 +18,15 @@
     <description>ePA MHD Validation Module</description>
 
     <scm>
-        <url>https://github.com/gematik/app-referencevalidator-valmodule-epa-mhd</url>
-        <connection>scm:git:git://github.com/gematik/app-referencevalidator-valmodule-epa-mhd.git</connection>
-        <developerConnection>scm:git:ssh://git@github.com:gematik/app-referencevalidator-valmodule-epa-mhd.git
+        <url>https://github.com/gematik/app-referencevalidator-module-epa-mhd</url>
+        <connection>scm:git:git://github.com/gematik/app-referencevalidator-module-epa-mhd.git</connection>
+        <developerConnection>scm:git:ssh://git@github.com:gematik/app-referencevalidator-module-epa-mhd.git
         </developerConnection>
     </scm>
 
     <issueManagement>
         <system>GitHub</system>
-        <url>https://github.com/gematik/app-referencevalidator-valmodule-epa-mhd/issues</url>
+        <url>https://github.com/gematik/app-referencevalidator-module-epa-mhd/issues</url>
     </issueManagement>
 
     <organization>
